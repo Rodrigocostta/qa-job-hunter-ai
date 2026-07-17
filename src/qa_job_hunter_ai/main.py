@@ -1,4 +1,5 @@
 from qa_job_hunter_ai.navegador.navegador import Navegador
+from qa_job_hunter_ai.buscador.linkedin import LinkedInBuscador
 
 
 def main():
@@ -7,9 +8,18 @@ def main():
 
     navegador.iniciar()
 
-    navegador.acessar("https://example.com")
+    buscador = LinkedInBuscador(
+        navegador.page
+    )
 
-    input("\nPressione ENTER para fechar o navegador...")
+    vagas = buscador.buscar_vagas(
+        "QA Júnior"
+    )
+
+    print("\nVagas encontradas:")
+
+    for vaga in vagas:
+        print(vaga)
 
     navegador.finalizar()
 
