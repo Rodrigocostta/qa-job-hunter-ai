@@ -5,7 +5,7 @@ class Navegador:
     """Responsável por controlar o navegador."""
 
     def __init__(self):
-        self.playwright = None7
+        self.playwright = None
         self.browser = None
         self.page = None
 
