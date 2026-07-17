@@ -19,7 +19,7 @@ def main():
     print("\nVagas encontradas:")
 
     for vaga in vagas:
-        print(vaga)
+        print("-", vaga)
 
     navegador.finalizar()
 
